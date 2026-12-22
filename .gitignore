@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environment and editor settings
+venv/
+.venv/
+.vscode/
+
+# Large datasets and generated AI artifacts
+datasets/raw/
+datasets/processed/
+datasets/dataset_material/
+datasets/dataset_brand/
+python/dataset_material/
+python/dataset_brand/
+python/models/
+python/captures/
+*.keras
+*.h5
+*.db
+*.sqlite
+
+# OS files
+Thumbs.db
+.DS_Store
